@@ -18,8 +18,8 @@
     --background-image: url(assets/imgs/kiki-dark-mode.png);
     --buton-switch-color: rgb(233, 233, 233);
     --buton-switch-image:  url(assets/moon.svg);
-    --card-color: #272648;
-    --card-buton-color: #151827;
+    --card-color: #3F2435;
+    --card-buton-color: #653D46;
 
 }
 
@@ -28,8 +28,8 @@
     --background-color: #557D63;
     --background-image: url(assets/imgs/kiki-ligth-mode.png);
     --buton-switch-image:  url(assets/sun.svg);
-    --card-color: #446d4c;
-    --card-buton-color: #0C4332;
+    --card-color: #6AA7A8;
+    --card-buton-color: #5B9798;
 }
 
 /**/
@@ -301,9 +301,9 @@ article button:hover {
 }
 
 .contato button {
-    background-color: var(--card-buton-color);
+    background-color: #272648;
     border: none;
-    margin-top: 20px;
+    margin: 50px auto 0 250px;
     height: 50px;
     width: 150px;
     border-radius: 50px;
